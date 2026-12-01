@@ -34,8 +34,8 @@
     "postcss": "^8.2.6"
   },
   "devDependencies": {
-    "@commitlint/cli": "21.2.4",
-    "@commitlint/config-conventional": "21.2.4",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
     "postcss": "8.5.34",
     "postcss-discard-comments": "9.0.8",
     "postcss-normalize-whitespace": "9.0.8"
